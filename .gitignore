@@ -1,0 +1,20 @@
+# CloudGuard runtime data - should not be committed
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+
+# Results/temp files
+*.tsv
+*.bak
+*.log
+
+# OS/editor cruft
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# Shell test artifacts
+/tmp/cloudguard_*
